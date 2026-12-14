@@ -10,16 +10,16 @@ Each skill is small and focused so it only loads when it is useful, and every de
 
 **Ask in chat.** In any Lovable project, write for example:
 
-> Install the `tdd` and `diagnosing-bugs` skills from github.com/Socialmannen/skills
+> Install the `tdd` and `diagnosing-bugs` skills from github.com/dedquist/skills
 
 or, for everything:
 
-> Install all skills from github.com/Socialmannen/skills
+> Install all skills from github.com/dedquist/skills
 
 Lovable imports them and asks you to approve. Approved skills appear under **Settings > Skills** and work in every project in the workspace. Under the hood Lovable uses the skills CLI, so this also works:
 
 ```bash
-npx skills add Socialmannen/skills@tdd
+npx skills add dedquist/skills@tdd
 ```
 
 **Use them.** Skills load automatically when your request matches their description, in English or in Swedish ("debug this" / "det funkar inte", "write a spec" / "skriv en spec", "are we ready to launch?" / "är vi redo att lansera?"). To call one explicitly, type `/` in the chat box and pick it, for example `/grilling`.

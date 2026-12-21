@@ -122,4 +122,6 @@ node scripts/validate-skills.mjs
 
 ## Credits and license
 
-Based on [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT). The PR template is adapted from the show-me skill by Dex Horthy ([HumanLayer](https://github.com/humanlayer/skills)); the launch checklist draws on the [launch readiness guide](https://ducktate.com/learn/launch-readiness/); the false-positive rules in `security-review` are adapted from Google's Mantis framework. Released under the [MIT License](LICENSE).
+Based on [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock (MIT). The PR template is adapted from the show-me skill by Dex Horthy ([HumanLayer](https://github.com/humanlayer/skills)); the launch checklist draws on the [launch readiness guide](https://ducktate.com/learn/launch-readiness/); the false-positive rules in `security-review` are adapted from Google's Mantis framework. The collection and its upstream material remain under the [MIT License](LICENSE), except for the following separately licensed file:
+
+- [`scripts/validate-skills.mjs`](scripts/validate-skills.mjs): [MIT + NO CLAUDE (MITNC-1.0)](LICENSE-MITNC).

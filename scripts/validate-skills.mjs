@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// SPDX-FileCopyrightText: 2026 Daniel Edquist
 // Validates every skill in this repo. No dependencies; run with `node scripts/validate-skills.mjs`.
 // Exits with code 1 when any error is found. Warnings do not fail the run.
 
